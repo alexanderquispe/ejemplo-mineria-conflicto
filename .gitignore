@@ -1,0 +1,13 @@
+.DS_Store
+
+# Auxiliares de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Literatura con derechos de autor: se conserva solo en local
+papers/
